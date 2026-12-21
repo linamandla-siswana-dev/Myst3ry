@@ -1,0 +1,30 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+artifacts/
+
+# IDE and user files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+# Packages and app bundles
+*.apk
+*.aab
+*.ipa
+*.msix
+*.nupkg
+
+# Signing keys
+*.keystore
+*.jks
+*.pfx
+*.p12
+*.mobileprovision
+
+# OS files
+.DS_Store
+Thumbs.db
