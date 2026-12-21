@@ -2,7 +2,7 @@
 
 A code-breaking game for mobile, built in C# with .NET MAUI. The app picks a secret three-digit code with no repeated digits, and you work it out from the hits and matches it gives you after each guess.
 
-Group 23's project for the Mobile Application Development module at the University of Fort Hare, 2026.
+Group 23's project for the Mobile Applications Development module at the University of Fort Hare, 2026. Awarded 87%.
 
 <p>
   <img src="docs/screenshots/play-light.png" width="19%" alt="Play screen in light mode" />
