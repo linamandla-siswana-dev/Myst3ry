@@ -52,13 +52,24 @@ The app follows MVVM, with services and pages supplied through dependency inject
 
 Good places to start reading are [`GameModel.cs`](Models/GameModel.cs) for the scoring rules and [`GameViewModel.cs`](ViewModels/GameViewModel.cs) for the game flow.
 
-## Project status
+## Running the app
 
-This repository has the application source from the project documentation. It does not build on its own yet, because these files still need to be added from the original project:
+You need the [.NET 10 SDK](https://dotnet.microsoft.com/download) and the .NET MAUI workload.
 
-- `Myst3ry.csproj`
-- `Platforms/`
-- `Resources/AppIcon/`, `Resources/Splash/`, `Resources/Images/` and `Resources/Fonts/`
+**Visual Studio (Windows):** install the *.NET Multi-platform App UI development* workload, open `Myst3ry.csproj`, choose an Android emulator or *Windows Machine*, and press F5.
+
+**Command line, with an Android emulator or phone connected:**
+
+```
+dotnet workload install maui-android
+dotnet build -t:Run -f net10.0-android
+```
+
+The *Build Android app* workflow under Actions also builds an installable APK on each push.
+
+## About this version
+
+The C# and XAML source comes from the group's project documentation. The project file, `Platforms/` folder and fonts come from the standard .NET 10 MAUI template, and the icons and splash screen were redrawn to match the original app.
 
 ## Team
 
